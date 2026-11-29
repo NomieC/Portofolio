@@ -1,8 +1,17 @@
-# React + Vite
+# Fidel Brian Dava — Interactive 3D Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live deployment: **[fidel-portofolio.vercel.app](https://fidel-portofolio.vercel.app)**
 
-Currently, two official plugins are available:
+Interactive developer portfolio built with **React**, **Vite**, and **Three.js**, featuring real-time 3D browser scenes, scroll choreography, and backend-integrated project showcases.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- **Frontend:** React, Vite, JavaScript / TypeScript
+- **3D & Motion:** Three.js, React Three Fiber, GSAP
+- **Deployment:** Vercel
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
